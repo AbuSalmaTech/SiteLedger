@@ -1,0 +1,211 @@
+{
+  "config": {
+    "target": "litres_dispensed",
+    "train_end": "2026-04-30",
+    "test_start": "2026-05-01",
+    "model": "HistGradientBoostingRegressor",
+    "random_state": 42,
+    "features": [
+      "lag_1",
+      "lag_2",
+      "lag_3",
+      "lag_7",
+      "lag_14",
+      "lag_21",
+      "roll_mean_7",
+      "roll_mean_14",
+      "roll_mean_28",
+      "roll_std_7",
+      "roll_std_14",
+      "roll_std_28",
+      "roll_max_7",
+      "trend_7_28",
+      "gens_lag1",
+      "hours_lag1",
+      "hours_roll7",
+      "expected_roll7",
+      "stock_lag1",
+      "cover_lag1",
+      "received_roll7",
+      "target_dow",
+      "target_is_weekend",
+      "target_month",
+      "target_day",
+      "site_id"
+    ]
+  },
+  "horizons": {
+    "h1": {
+      "model": {
+        "mae": 459.4,
+        "rmse": 614.9,
+        "mape_pct": 24.26
+      },
+      "seasonal_naive": {
+        "mae": 583.3,
+        "rmse": 778.1,
+        "mape_pct": 29.89
+      },
+      "moving_avg_7": {
+        "mae": 644.5,
+        "rmse": 816.3,
+        "mape_pct": 31.43
+      },
+      "mae_improvement_pct_vs_best_baseline": 21.24,
+      "n_train": 728,
+      "n_test": 488,
+      "per_site": [
+        {
+          "site_id": 1,
+          "site_name": "Rumuola Base Camp",
+          "mae": 670.3,
+          "mape_pct": 10.06,
+          "baseline_mae": 1181.7,
+          "baseline_mape_pct": 18.27
+        },
+        {
+          "site_id": 2,
+          "site_name": "Obigbo Flow Station",
+          "mae": 338.7,
+          "mape_pct": 10.95,
+          "baseline_mae": 496.8,
+          "baseline_mape_pct": 16.89
+        },
+        {
+          "site_id": 3,
+          "site_name": "Yenagoa Operations Camp",
+          "mae": 548.7,
+          "mape_pct": 28.87,
+          "baseline_mae": 704.0,
+          "baseline_mape_pct": 40.12
+        },
+        {
+          "site_id": 4,
+          "site_name": "Warri Central Warehouse",
+          "mae": 328.9,
+          "mape_pct": 19.33,
+          "baseline_mae": 409.4,
+          "baseline_mape_pct": 25.29
+        },
+        {
+          "site_id": 5,
+          "site_name": "Lekki Head Office",
+          "mae": 576.4,
+          "mape_pct": 45.09,
+          "baseline_mae": 651.8,
+          "baseline_mape_pct": 50.07
+        },
+        {
+          "site_id": 6,
+          "site_name": "Gwagwalada Tower Cluster",
+          "mae": 453.1,
+          "mape_pct": 46.65,
+          "baseline_mae": 558.3,
+          "baseline_mape_pct": 52.74
+        },
+        {
+          "site_id": 7,
+          "site_name": "Kano Processing Plant",
+          "mae": 342.6,
+          "mape_pct": 8.69,
+          "baseline_mae": 673.7,
+          "baseline_mape_pct": 17.99
+        },
+        {
+          "site_id": 8,
+          "site_name": "Eket Shore Camp",
+          "mae": 416.2,
+          "mape_pct": 27.98,
+          "baseline_mae": 480.8,
+          "baseline_mape_pct": 33.39
+        }
+      ]
+    },
+    "h7": {
+      "model": {
+        "mae": 466.2,
+        "rmse": 623.0,
+        "mape_pct": 24.81
+      },
+      "seasonal_naive": {
+        "mae": 583.3,
+        "rmse": 778.1,
+        "mape_pct": 29.89
+      },
+      "moving_avg_7": {
+        "mae": 645.0,
+        "rmse": 824.3,
+        "mape_pct": 31.56
+      },
+      "mae_improvement_pct_vs_best_baseline": 20.08,
+      "n_train": 680,
+      "n_test": 488,
+      "per_site": [
+        {
+          "site_id": 1,
+          "site_name": "Rumuola Base Camp",
+          "mae": 677.0,
+          "mape_pct": 10.11,
+          "baseline_mae": 1167.4,
+          "baseline_mape_pct": 18.1
+        },
+        {
+          "site_id": 2,
+          "site_name": "Obigbo Flow Station",
+          "mae": 341.5,
+          "mape_pct": 10.98,
+          "baseline_mae": 510.8,
+          "baseline_mape_pct": 17.48
+        },
+        {
+          "site_id": 3,
+          "site_name": "Yenagoa Operations Camp",
+          "mae": 495.9,
+          "mape_pct": 27.72,
+          "baseline_mae": 691.6,
+          "baseline_mape_pct": 39.94
+        },
+        {
+          "site_id": 4,
+          "site_name": "Warri Central Warehouse",
+          "mae": 253.2,
+          "mape_pct": 14.68,
+          "baseline_mae": 398.6,
+          "baseline_mape_pct": 24.64
+        },
+        {
+          "site_id": 5,
+          "site_name": "Lekki Head Office",
+          "mae": 642.1,
+          "mape_pct": 46.14,
+          "baseline_mae": 669.6,
+          "baseline_mape_pct": 51.29
+        },
+        {
+          "site_id": 6,
+          "site_name": "Gwagwalada Tower Cluster",
+          "mae": 559.1,
+          "mape_pct": 55.82,
+          "baseline_mae": 558.3,
+          "baseline_mape_pct": 53.62
+        },
+        {
+          "site_id": 7,
+          "site_name": "Kano Processing Plant",
+          "mae": 366.6,
+          "mape_pct": 9.22,
+          "baseline_mae": 682.8,
+          "baseline_mape_pct": 18.31
+        },
+        {
+          "site_id": 8,
+          "site_name": "Eket Shore Camp",
+          "mae": 394.2,
+          "mape_pct": 28.07,
+          "baseline_mae": 480.6,
+          "baseline_mape_pct": 32.53
+        }
+      ]
+    }
+  }
+}
